@@ -1,0 +1,17 @@
+{
+  "name": "mentra-glasses-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MentraOS Glasses Simulator - Test apps without physical hardware",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
+    "clean": "rm -rf packages/*/dist packages/*/node_modules node_modules"
+  },
+  "keywords": ["mentraos", "smart-glasses", "simulator", "augmented-reality"],
+  "author": "",
+  "license": "MIT"
+}
